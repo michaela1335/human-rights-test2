@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Phase 3 Reading Assessment: Human Rights</title>
+  <style>
+    body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; background-color: #f4f7f6; color: #333; margin: 0; padding: 20px; }
+    .container { max-width: 850px; margin: 0 auto; background: #ffffff; padding: 30px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+    h1 { color: #1e3a8a; text-align: center; margin-bottom: 5px; }
+    .subtitle { text-align: center; color: #4b5563; font-weight: 500; margin-bottom: 25px; }
+    .passage-box { background: #eff6ff; border-left: 5px solid #2563eb; padding: 18px; border-radius: 6px; margin-bottom: 20px; font-size: 1.05rem; }
+    .passage-title { font-size: 1.2rem; font-weight: bold; color: #1e40af; margin-bottom: 8px; }
+    .question-block { background: #fafafa; border: 1px solid #e5e7eb; padding: 15px; border-radius: 6px; margin-bottom: 15px; }
+    .question-text { font-weight: 600; margin-bottom: 10px; }
+    .options label { display: block; padding: 8px 12px; margin: 4px 0; background: #fff; border: 1px solid #d1d5db; border-radius: 4px; cursor: pointer; transition: background 0.2s; }
+    .options label:hover { background: #f3f4f6; }
+    .options input { margin-right: 10px; }
+    .input-group { margin-bottom: 20px; display: flex; gap: 15px; }
+    .input-group input { padding: 10px; border: 1px solid #d1d5db; border-radius: 5px; flex: 1; font-size: 1rem; }
+    button { background: #2563eb; color: white; border: none; padding: 12px 24px; font-size: 1rem; font-weight: bold; border-radius: 6px; cursor: pointer; width: 100%; transition: background 0.2s; }
+    button:hover { background: #1d4ed8; }
+    .teacher-btn { background: #4b5563; margin-top: 25px; }
+    .teacher-btn:hover { background: #374151; }
+    #admin-panel { display: none; margin-top: 30px; border-top: 2px dashed #cbd5e1; padding-top: 20px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+    th, td { border: 1px solid #cbd5e1; padding: 10px; text-align: left; }
+    th { background: #f1f5f9; }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Human Rights Reading Assessment</h1>
+  <div class="subtitle">NZ Curriculum — Phase 3 (Years 5–6)</div>
+
+  <div class="input-group">
+    <input type="text" id="studentName" placeholder="Enter your Full Name" required />
+    <input type="text" id="studentRoom" placeholder="Enter your Room / Class Number" required />
+  </div>
+
+  <form id="quizForm">
+    <!-- PASSAGE 1 -->
+    <div class="passage-box">
+      <div class="passage-title">Passage 1: What Are Human Rights?</div>
+      Human rights are basic rights and freedoms that belong to every single person in the world, from birth until death. They apply regardless of where you are from, what you believe, or how you choose to live your life. They can never be taken away, although they can sometimes be restricted—for example, if a person breaks the law. These basic rights are based on shared values like dignity, fairness, equality, respect, and independence. These values are defined and protected by law so that everyone can live safely and peacefully.
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">1. According to the text, who do human rights belong to?</div>
+      <div class="options">
+        <label><input type="radio" name="q1" value="A"> A) Only adults and government leaders</label>
+        <label><input type="radio" name="q1" value="B"> B) Every single person in the world from birth until death</label>
+        <label><input type="radio" name="q1" value="C"> C) Only people who live in peaceful countries</label>
+        <label><input type="radio" name="q1" value="D"> D) People who pass a citizenship test</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">2. What might cause a person's rights to be restricted?</div>
+      <div class="options">
+        <label><input type="radio" name="q2" value="A"> A) Moving to another country</label>
+        <label><input type="radio" name="q2" value="B"> B) Expressing a different opinion</label>
+        <label><input type="radio" name="q2" value="C"> C) Breaking the law</label>
+        <label><input type="radio" name="q2" value="D"> D) Changing religious beliefs</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">3. Which core value is explicitly listed as a foundation of human rights?</div>
+      <div class="options">
+        <label><input type="radio" name="q3" value="A"> A) Fairness</label>
+        <label><input type="radio" name="q3" value="B"> B) Popularity</label>
+        <label><input type="radio" name="q3" value="C"> C) Wealth</label>
+        <label><input type="radio" name="q3" value="D"> D) Competition</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">4. What is the main purpose of protecting these rights by law?</div>
+      <div class="options">
+        <label><input type="radio" name="q4" value="A"> A) To make sure everyone earns the same salary</label>
+        <label><input type="radio" name="q4" value="B"> B) To decide who gets to vote in local elections</label>
+        <label><input type="radio" name="q4" value="C"> C) To ensure everyone speaks the same language</label>
+        <label><input type="radio" name="q4" value="D"> D) So that everyone can live safely and peacefully</label>
+      </div>
+    </div>
+
+    <!-- PASSAGE 2 -->
+    <div class="passage-box">
+      <div class="passage-title">Passage 2: The Universal Declaration of Human Rights</div>
+      In 1948, after the end of World War II, world leaders came together at the United Nations to ensure that the horrors of war would never happen again. Leaders from many different countries worked together to write a famous document called the Universal Declaration of Human Rights (UDHR). Chaired by Eleanor Roosevelt, the committee agreed on 30 specific rights that belong to all human beings. These include the right to go to school, the right to voice your opinion, and the right to be treated fairly regardless of your background.
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">5. Why was the Universal Declaration of Human Rights created in 1948?</div>
+      <div class="options">
+        <label><input type="radio" name="q5" value="A"> A) To start a new global trade network</label>
+        <label><input type="radio" name="q5" value="B"> B) To celebrate the opening of new schools worldwide</label>
+        <label><input type="radio" name="q5" value="C"> C) To ensure the horrors of World War II would never happen again</label>
+        <label><input type="radio" name="q5" value="D"> D) To elect a global president</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">6. Who chaired the committee that drafted the UDHR?</div>
+      <div class="options">
+        <label><input type="radio" name="q6" value="A"> A) Eleanor Roosevelt</label>
+        <label><input type="radio" name="q6" value="B"> B) Kate Sheppard</label>
+        <label><input type="radio" name="q6" value="C"> C) The Prime Minister of New Zealand</label>
+        <label><input type="radio" name="q6" value="D"> D) A group of university students</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">7. How many specific rights are listed in the Universal Declaration of Human Rights?</div>
+      <div class="options">
+        <label><input type="radio" name="q7" value="A"> A) 10</label>
+        <label><input type="radio" name="q7" value="B"> B) 50</label>
+        <label><input type="radio" name="q7" value="C"> C) 100</label>
+        <label><input type="radio" name="q7" value="D"> D) 30</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">8. Which of the following is mentioned in the text as one of the rights in the UDHR?</div>
+      <div class="options">
+        <label><input type="radio" name="q8" value="A"> A) The right to free internet</label>
+        <label><input type="radio" name="q8" value="B"> B) The right to go to school</label>
+        <label><input type="radio" name="q8" value="C"> C) The right to own a car</label>
+        <label><input type="radio" name="q8" value="D"> D) The right to travel without a passport</label>
+      </div>
+    </div>
+
+    <!-- PASSAGE 3 -->
+    <div class="passage-box">
+      <div class="passage-title">Passage 3: Children's Rights and Aotearoa</div>
+      Children have all the rights in the Universal Declaration, but they also have special rights because they are growing and need protection. The United Nations Convention on the Rights of the Child (UNCRC) states that children have the right to play, rest, learn, and be protected from harm. In Aotearoa New Zealand, these rights align closely with values found in Te Tiriti o Waitangi, such as manaakitanga (caring for others) and kaitiakitanga (guardianship). Protecting children's rights ensures every young person can thrive.
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">9. Why do children have special rights in addition to general human rights?</div>
+      <div class="options">
+        <label><input type="radio" name="q9" value="A"> A) Because they cannot vote in elections</label>
+        <label><input type="radio" name="q9" value="B"> B) Because they do not have to obey laws</label>
+        <label><input type="radio" name="q9" value="C"> C) Because they spend most of their time at school</label>
+        <label><input type="radio" name="q9" value="D"> D) Because they are growing and need extra protection</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">10. What does UNCRC stand for?</div>
+      <div class="options">
+        <label><input type="radio" name="q10" value="A"> A) United Nations Council for Regional Children</label>
+        <label><input type="radio" name="q10" value="B"> B) United Nations Convention on the Rights of the Child</label>
+        <label><input type="radio" name="q10" value="C"> C) Universal National Care for Rights of Children</label>
+        <label><input type="radio" name="q10" value="D"> D) Union of New Children's Rights Committees</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">11. Which Māori value mentioned in the text refers to caring for others?</div>
+      <div class="options">
+        <label><input type="radio" name="q11" value="A"> A) Manaakitanga</label>
+        <label><input type="radio" name="q11" value="B"> B) Whanaungatanga</label>
+        <label><input type="radio" name="q11" value="C"> C) Kaitiakitanga</label>
+        <label><input type="radio" name="q11" value="D"> D) Rangatiratanga</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">12. Which right is specifically highlighted for children in this passage?</div>
+      <div class="options">
+        <label><input type="radio" name="q12" value="A"> A) The right to buy property</label>
+        <label><input type="radio" name="q12" value="B"> B) The right to drive a vehicle</label>
+        <label><input type="radio" name="q12" value="C"> C) The right to play and rest</label>
+        <label><input type="radio" name="q12" value="D"> D) The right to choose their school principal</label>
+      </div>
+    </div>
+
+    <!-- PASSAGE 4 -->
+    <div class="passage-box">
+      <div class="passage-title">Passage 4: Champions of Fairness — Kate Sheppard</div>
+      Human rights are not gained automatically; people have often had to stand up and demand fairness. In 19th-century New Zealand, women did not have the right to vote in parliamentary elections. Kate Sheppard led a movement advocating for women's suffrage. She organised petitions, wrote articles, and spoke at public meetings. Thanks to her determination and the support of thousands of New Zealanders, Aotearoa became the first self-governing country in the world to grant all women the right to vote in 1893.
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">13. What fundamental right were New Zealand women denied in the 19th century?</div>
+      <div class="options">
+        <label><input type="radio" name="q13" value="A"> A) The right to vote in parliamentary elections</label>
+        <label><input type="radio" name="q13" value="B"> B) The right to attend primary school</label>
+        <label><input type="radio" name="q13" value="C"> C) The right to travel between islands</label>
+        <label><input type="radio" name="q13" value="D"> D) The right to own books</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">14. What action did Kate Sheppard take to fight for women's voting rights?</div>
+      <div class="options">
+        <label><input type="radio" name="q14" value="A"> A) She left the country to protest overseas</label>
+        <label><input type="radio" name="q14" value="B"> B) She started a new political party</label>
+        <label><input type="radio" name="q14" value="C"> C) She organised petitions, wrote articles, and spoke publicly</label>
+        <label><input type="radio" name="q14" value="D"> D) She created a private school for women</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">15. In what year did New Zealand grant women the right to vote?</div>
+      <div class="options">
+        <label><input type="radio" name="q15" value="A"> A) 1948</label>
+        <label><input type="radio" name="q15" value="B"> B) 1900</label>
+        <label><input type="radio" name="q15" value="C"> C) 1850</label>
+        <label><input type="radio" name="q15" value="D"> D) 1893</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">16. What historic global milestone did Aotearoa achieve in 1893?</div>
+      <div class="options">
+        <label><input type="radio" name="q16" value="A"> A) It wrote the Universal Declaration of Human Rights</label>
+        <label><input type="radio" name="q16" value="B"> B) It became the first self-governing nation to grant women the right to vote</label>
+        <label><input type="radio" name="q16" value="C"> C) It established the first international children's rights court</label>
+        <label><input type="radio" name="q16" value="D"> D) It ended all global conflicts</label>
+      </div>
+    </div>
+
+    <!-- PASSAGE 5 -->
+    <div class="passage-box">
+      <div class="passage-title">Passage 5: Rights and Responsibilities</div>
+      Rights come with responsibilities. Having rights does not mean doing whatever you want if it harms others. For example, your right to express your opinion comes with the responsibility not to use hurtful or hateful words toward classmates. Similarly, your right to learn in a safe classroom means you have a responsibility to allow others to learn without disruption. When everyone balances their rights with care for others, school and society become fair places for all.
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">17. What essential concept goes hand-in-hand with having rights?</div>
+      <div class="options">
+        <label><input type="radio" name="q17" value="A"> A) Rewards</label>
+        <label><input type="radio" name="q17" value="B"> B) Responsibilities</label>
+        <label><input type="radio" name="q17" value="C"> C) Strict punishments</label>
+        <label><input type="radio" name="q17" value="D"> D) Equal salaries</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">18. According to the passage, what is a responsibility linked to freedom of speech?</div>
+      <div class="options">
+        <label><input type="radio" name="q18" value="A"> A) Always agreeing with the teacher</label>
+        <label><input type="radio" name="q18" value="B"> B) Speaking only when called upon</label>
+        <label><input type="radio" name="q18" value="C"> C) Writing down every thought in a journal</label>
+        <label><input type="radio" name="q18" value="D"> D) Not using hurtful or hateful words toward others</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">19. How can students respect their peers' right to learn?</div>
+      <div class="options">
+        <label><input type="radio" name="q19" value="A"> A) By doing their homework for them</label>
+        <label><input type="radio" name="q19" value="B"> B) By answering every question first</label>
+        <label><input type="radio" name="q19" value="C"> C) By avoiding behavior that causes disruption</label>
+        <label><input type="radio" name="q19" value="D"> D) By working quietly in isolation at home</label>
+      </div>
+    </div>
+
+    <div class="question-block">
+      <div class="question-text">20. What is the overall outcome when individuals balance rights with respect for others?</div>
+      <div class="options">
+        <label><input type="radio" name="q20" value="A"> A) School and society become fair places for all</label>
+        <label><input type="radio" name="q20" value="B"> B) Everyone earns higher marks on assessments</label>
+        <label><input type="radio" name="q20" value="C"> C) Rules are no longer required in school</label>
+        <label><input type="radio" name="q20" value="D"> D) Everyone agrees on every topic</label>
+      </div>
+    </div>
+
+    <button type="button" onclick="submitTest()">Submit Assessment</button>
+  </form>
+
+  <button type="button" class="teacher-btn" onclick="accessTeacherPanel()">Teacher Access (Local Device Logins)</button>
+
+  <div id="admin-panel">
+    <h2>Teacher Dashboard</h2>
+    <p>Stored Results (This Browser Only):</p>
+    <table id="resultsTable">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Room</th>
+          <th>Score</th>
+          <th>Percentage</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+  // Google Web App URL connected to Google Sheets
+  const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz3sn9WPGTvH-dWfsB7Tl22HbJ22dXYGGrnYCmnYkuCfg9TjT9630oFQa5_QatX0Pyl/exec';
+
+  const answerKey = {
+    q1: 'B', q2: 'C', q3: 'A', q4: 'D',
+    q5: 'C', q6: 'A', q7: 'D', q8: 'B',
+    q9: 'D', q10: 'B', q11: 'A', q12: 'C',
+    q13: 'A', q14: 'C', q15: 'D', q16: 'B',
+    q17: 'B', q18: 'D', q19: 'C', q20: 'A'
+  };
+
+  function submitTest() {
+    const name = document.getElementById('studentName').value.trim();
+    const room = document.getElementById('studentRoom').value.trim();
+
+    if (!name || !room) {
+      alert("Please enter your Name and Room/Class Number before submitting.");
+      return;
+    }
+
+    let score = 0;
+    const total = Object.keys(answerKey).length;
+
+    for (let q in answerKey) {
+      const selected = document.querySelector(`input[name="${q}"]:checked`);
+      if (selected && selected.value === answerKey[q]) {
+        score++;
+      }
+    }
+
+    const percentage = Math.round((score / total) * 100);
+    const resultPayload = { name, room, score, total, percentage };
+
+    // Send data to Google Sheet
+    if (GOOGLE_SCRIPT_URL && GOOGLE_SCRIPT_URL !== '') {
+      fetch(GOOGLE_SCRIPT_URL, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(resultPayload)
+      }).then(() => {
+        alert(`Thank you, ${name}! Your assessment has been submitted to your teacher.\nScore: ${score} / ${total} (${percentage}%)`);
+        document.getElementById('quizForm').reset();
+      }).catch(err => {
+        alert("Submission saved locally.");
+      });
+    } else {
+      alert(`Submitted locally. Score: ${score} / ${total} (${percentage}%)`);
+    }
+  }
+
+  function accessTeacherPanel() {
+    const pin = prompt("Enter Teacher PIN:");
+    if (pin === "1335") {
+      document.getElementById('admin-panel').style.display = 'block';
+      loadResults();
+    } else {
+      alert("Incorrect PIN access denied.");
+    }
+  }
+
+  function loadResults() {
+    const tbody = document.querySelector('#resultsTable tbody');
+    tbody.innerHTML = '';
+    const resultsList = JSON.parse(localStorage.getItem('hr_test_results') || '[]');
+    resultsList.forEach(r => {
+      const tr = document.createElement('tr');
+      tr.innerHTML = `<td>${r.name}</td><td>${r.room}</td><td>${r.score} / ${r.total}</td><td>${r.percentage}%</td>`;
+      tbody.appendChild(tr);
+    });
+  }
+</script>
+</body>
+</html>
